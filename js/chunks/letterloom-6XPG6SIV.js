@@ -1,0 +1,1 @@
+import{i as r,k as t}from"./chunk-QMO4QOWY.js";import"./chunk-NZKCD4LF.js";import"./chunk-232HCKXV.js";import"./chunk-UWL6YG5V.js";import"./chunk-LOUNQWEI.js";function i(e,o){return t(e,o,{size:15,premOf:r,vs:o.vs||"solo",title:"Letter Loom",bg:"img/bg/wordtable.jpg",tint:"rgba(30,12,0,0.3)"})}export{i as default};

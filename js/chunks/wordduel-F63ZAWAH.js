@@ -1,0 +1,1 @@
+import{j as r,k as e}from"./chunk-QMO4QOWY.js";import"./chunk-NZKCD4LF.js";import"./chunk-232HCKXV.js";import"./chunk-UWL6YG5V.js";import"./chunk-LOUNQWEI.js";function m(t,o){return e(t,o,{size:11,premOf:r,vs:"cpu",title:"Word Duel",bg:"img/bg/lanternporch.jpg",tint:"rgba(8,8,20,0.28)"})}export{m as default};
